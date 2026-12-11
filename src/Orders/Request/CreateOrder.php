@@ -88,6 +88,7 @@ class CreateOrder extends AbstractEntity
      *          promotionId?:string,
      *          coterminosityDate?:string,
      *          coterminositySubscriptionRef?:string,
+     *          termEndDateStrategy?:string,
      *          sku?:string
      *          }
      *     } $data

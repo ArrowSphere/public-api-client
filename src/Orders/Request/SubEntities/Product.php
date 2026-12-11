@@ -24,6 +24,7 @@ class Product extends AbstractEntity
     public const COLUMN_PROMOTION_ID = 'promotionId';
     public const COLUMN_COTERMINOSITY_DATE = 'coterminosityDate';
     public const COLUMN_COTERMINOSITY_SUBSCRIPTION_REF = 'coterminositySubscriptionRef';
+    public const COLUMN_TERM_END_DATE_STRATEGY = 'termEndDateStrategy';
     public const COLUMN_SKU = 'sku';
     public const COLUMN_BUNDLE_ARROW_SPHERE_SKU = 'bundleArrowSphereSku';
     public const COLUMN_BUNDLE_UUID = 'bundleUuid';
@@ -129,6 +130,12 @@ class Product extends AbstractEntity
      */
     #[Property()]
     protected ?string $coterminositySubscriptionRef = null;
+
+    /**
+     * @var string|null
+     */
+    #[Property()]
+    protected ?string $termEndDateStrategy = null;
 
     /**
      * @var string|null
@@ -282,6 +289,14 @@ class Product extends AbstractEntity
     public function getCoterminositySubscriptionRef(): ?string
     {
         return $this->coterminositySubscriptionRef;
+    }
+
+    /**
+     * @return string|null
+     */
+    public function getTermEndDateStrategy(): ?string
+    {
+        return $this->termEndDateStrategy;
     }
 
     /**

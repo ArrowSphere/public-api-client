@@ -5,6 +5,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Added the optional `termEndDateStrategy` field to the `Product` order request entity
+- Fixed the install of the dev dependencies with Composer 2.11, which refused the `nesbot/carbon` and `symfony/http-foundation` versions required by `illuminate/validation` because of their security advisories; they are only used by the tests of the deprecated legacy validation
+
 ## [0.11.40] - 2026-11-13
 
 - Added the ERP SKU to the offer price bands

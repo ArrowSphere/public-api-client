@@ -49,6 +49,14 @@
     }
   },
   "config": {
+    "policy": {
+      "advisories": {
+        "ignore": [
+          "nesbot/carbon",
+          "symfony/http-foundation"
+        ]
+      }
+    },
     "sort-packages": true
   }
 }

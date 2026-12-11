@@ -31,6 +31,7 @@ class ProductTest extends AbstractEntityTest
                     'promotionId'                  => 'my promotion id',
                     'coterminosityDate'            => 'my coterminosity date',
                     'coterminositySubscriptionRef' => 'my coterminosity subscription ref',
+                    'termEndDateStrategy'          => 'CALENDAR_MONTH',
                     'sku'                          => 'my sku',
                     'bundleArrowSphereSku'         => 'my bundle arrow sphere sku',
                     'bundleUuid'                   => 'my bundle uuid',
@@ -54,6 +55,7 @@ class ProductTest extends AbstractEntityTest
     "promotionId": "my promotion id",
     "coterminosityDate": "my coterminosity date",
     "coterminositySubscriptionRef": "my coterminosity subscription ref",
+    "termEndDateStrategy": "CALENDAR_MONTH",
     "sku": "my sku",
     "bundleArrowSphereSku": "my bundle arrow sphere sku",
     "bundleUuid": "my bundle uuid"
