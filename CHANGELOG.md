@@ -5,6 +5,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.41] - 2026-12-14
+
 - Added the optional `termEndDateStrategy` field to the `Product` order request entity
 - Fixed the install of the dev dependencies with Composer 2.11, which refused the `nesbot/carbon` and `symfony/http-foundation` versions required by `illuminate/validation` because of their security advisories; they are only used by the tests of the deprecated legacy validation
 
@@ -779,7 +781,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Entity Price: use PriceBand now, which is in the Catalog namespace where it belongs
 - Entity Service: the root entity is deprecated, and the one in the Catalog namespace should be used
 
-[Unreleased]: https://github.com/ArrowSphere/public-api-client/compare/0.11.40...HEAD
+[Unreleased]: https://github.com/ArrowSphere/public-api-client/compare/0.11.41...HEAD
+[0.11.41]: https://github.com/ArrowSphere/public-api-client/compare/0.11.40...0.11.41
 [0.11.40]: https://github.com/ArrowSphere/public-api-client/compare/0.11.39...0.11.40
 [0.11.39]: https://github.com/ArrowSphere/public-api-client/compare/0.11.38...0.11.39
 [0.11.38]: https://github.com/ArrowSphere/public-api-client/compare/0.11.37...0.11.38
