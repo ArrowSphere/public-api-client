@@ -5,6 +5,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Added the `cancelProvision()` method to the customers client, to request the cancellation of the provision of a customer on a program
+
 ## [0.11.41] - 2026-12-14
 
 - Added the optional `termEndDateStrategy` field to the `Product` order request entity

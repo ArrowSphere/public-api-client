@@ -912,6 +912,23 @@ JSON;
         self::assertSame('ok', $res);
     }
 
+    public function testCancelProvision(): void
+    {
+        $this->httpClient
+            ->expects(self::once())
+            ->method('request')
+            ->with('DELETE', 'https://www.test.com/customers/XSP123456/provision?program=MSCP', [
+                'headers' => [
+                    'apiKey' => '123456',
+                    'Content-Type' => 'application/json',
+                    'User-Agent' => $this->userAgentHeader,
+                ],
+            ])
+            ->willReturn(new Response(202, []));
+
+        $this->client->cancelProvision('XSP123456', 'MSCP');
+    }
+
     public function testExportCustomersCompany(): void
     {
         $payload = [

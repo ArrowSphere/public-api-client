@@ -392,6 +392,26 @@ class CustomersClient extends AbstractClient
     }
 
     /**
+     * Requests the cancellation of the provision of a customer on a program
+     *
+     * @param string $customerReference
+     * @param string $program
+     * @param array $parameters
+     *
+     * @return void
+     *
+     * @throws NotFoundException
+     * @throws GuzzleException
+     * @throws PublicApiClientException
+     */
+    public function cancelProvision(string $customerReference, string $program, array $parameters = []): void
+    {
+        $this->path = '/customers/' . urlencode($customerReference) . '/provision';
+
+        $this->delete(array_merge($parameters, ['program' => $program]));
+    }
+
+    /**
      * @throws EntitiesException
      * @throws NotFoundException
      * @throws EntityValidationException
