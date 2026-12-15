@@ -238,6 +238,19 @@ $payload = [
 $client->postProvision($reference, new ProvisionRequest($payload));
 ```
 
+### Cancel provision
+
+You can request the cancellation of the provision of a customer on a program by calling the `cancelProvision()` method.
+
+Example:
+
+```php
+$reference = 'XSP12345';
+$program = 'MSCP';
+
+$client->cancelProvision($reference, $program);
+```
+
 ### Start migration
 
 You can start migration by calling the `postMigration()` method.
